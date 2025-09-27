@@ -18,3 +18,5 @@ function calculate(){
          display.value = "Error";
     }
 }
+
+console.log('version30');
